@@ -1,0 +1,2316 @@
+{
+  "A1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/A1-profile.png",
+    "gripImg": "holds/A1-grip.png",
+    "desc": "Incut crimp, angled right \nMacro foothold (incut)"
+  },
+  "B1": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/B1-profile.png",
+    "gripImg": "holds/B1-grip.png",
+    "desc": "Incut crimp, angled left, or pinch \nMacro foothold (incut)"
+  },
+  "C1": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/C1-profile.png",
+    "gripImg": "holds/C1-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)"
+  },
+  "D1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/D1-profile.png",
+    "gripImg": "holds/D1-grip.png",
+    "desc": "Incut left sidepull crimp \nMacro foothold (incut)"
+  },
+  "E1": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/E1-profile.png",
+    "gripImg": "holds/E1-grip.png",
+    "desc": "Flat left sidepull crimp \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "F1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F1-profile.png",
+    "gripImg": "holds/F1-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "G1": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/G1-profile.png",
+    "gripImg": "holds/G1-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)",
+    "notes": "Usually set as a foothold due to being row 1. You can really dig a toe deep into this hold and use it to pull with the leg."
+  },
+  "H1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/H1-profile.png",
+    "gripImg": "holds/H1-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges you find on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "I1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/I1-profile.png",
+    "gripImg": "holds/I1-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "J1": {
+    "tier": 1,
+    "type": ["Pinch", "Jug"],
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/J1-profile.png",
+    "gripImg": "holds/J1-grip.png",
+    "desc": "Deeply incut pinch jug \nMacro foothold (incut)",
+    "notes": "Juggy, but rarely usd as a handhold due to being row 1. Good for drop knees and heel hooks."
+  },
+  "K1": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/K1-profile.png",
+    "gripImg": "holds/K1-grip.png",
+    "desc": "Flat crimp, angled right \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "L1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/L1-profile.png",
+    "gripImg": "holds/L1-grip.png",
+    "desc": "Incut left sidepull crimp \nMacro foothold (incut)"
+  },
+  "M1": {
+    "tier": 3,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/M1-profile.png",
+    "gripImg": "holds/M1-grip.png",
+    "desc": "Fat sloping vertical pinch \nMacro foothold (sloping)",
+    "notes": "Sloping pinch set: these are the worst pinches on the Kilter Board. M1 is rarely used as a handhold (or ever) due to being row 1."
+  },
+  "N1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N1-profile.png",
+    "gripImg": "holds/N1-grip.png",
+    "desc": "Incut right sidepull crimp \nMacro foothold (incut)"
+  },
+  "O1": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O1-profile.png",
+    "gripImg": "holds/O1-grip.png",
+    "desc": "Long, deeply incut jug \nMacro foothold (incut)"
+  },
+  "P1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/P1-profile.png",
+    "gripImg": "holds/P1-grip.png",
+    "desc": "Incut right sidepull crimp \nMacro foothold (incut)"
+  },
+  "Q1": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/Q1-profile.png",
+    "gripImg": "holds/Q1-grip.png",
+    "desc": "Incut right sidepull crimp or pinch \nMacro foothold (incut)"
+  },
+  "A2": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/A2-profile.png",
+    "gripImg": "holds/A2-grip.png",
+    "desc": "Incut pinch or crimp \nMacro foothold (incut)"
+  },
+  "B2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/B2-profile.png",
+    "gripImg": "holds/B2-grip.png",
+    "desc": "Slightly incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "C2": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/C2-profile.png",
+    "gripImg": "holds/C2-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (incut)"
+  },
+  "D2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/D2-profile.png",
+    "gripImg": "holds/D2-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "E2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E2-profile.png",
+    "gripImg": "holds/E2-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "F2": {
+    "tier": 2,
+    "type": "Undercling",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/F2-profile.png",
+    "gripImg": "holds/F2-grip.png",
+    "desc": "Slightly incut, sloping undercling \nMacro foothold (sloping)"
+  },
+  "G2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/G2-profile.png",
+    "gripImg": "holds/G2-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "H2": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/H2-profile.png",
+    "gripImg": "holds/H2-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (incut)",
+    "notes": "One of the mega jug underclings, along with C4 and I11. Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "I2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/I2-profile.png",
+    "gripImg": "holds/I2-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "J2": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/J2-profile.png",
+    "gripImg": "holds/J2-grip.png",
+    "desc": "Deeply incut sloping undercling jug \nMacro foothold (sloping)"
+  },
+  "K2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~15 mm edge",
+    "profileImg": "holds/K2-profile.png",
+    "gripImg": "holds/K2-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "L2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/L2-profile.png",
+    "gripImg": "holds/L2-grip.png",
+    "desc": "Incut right sidepull crimp \nMacro foothold (incut)"
+  },
+  "M2": {
+    "tier": 2,
+    "type": "Undercling",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M2-profile.png",
+    "gripImg": "holds/M2-grip.png",
+    "desc": "Slightly incut, sloping undercling \nMacro foothold (sloping)"
+  },
+  "N2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N2-profile.png",
+    "gripImg": "holds/N2-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp with square edge \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "O2": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O2-profile.png",
+    "gripImg": "holds/O2-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (incut)"
+  },
+  "P2": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/P2-profile.png",
+    "gripImg": "holds/P2-grip.png",
+    "desc": "Incut crimp, angled right \nMacro foothold (incut)"
+  },
+  "Q2": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/Q2-profile.png",
+    "gripImg": "holds/Q2-grip.png",
+    "desc": "Slightly incut flat pinch with square edge, vertical \nMacro foothold (flat)",
+	"notes": "Left side is incut, right side flat. Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut makes a surprisingly big difference."
+  },
+  "A3": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/A3-profile.png",
+    "gripImg": "holds/A3-grip.png",
+    "desc": "Flat pinch with square edge, vertical \nMacro foothold (flat)"
+  },
+  "B3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/B3-profile.png",
+    "gripImg": "holds/B3-grip.png",
+    "desc": "Incut left sidepull crimp \nMacro foothold (incut)"
+  },
+  "C3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/C3-profile.png",
+    "gripImg": "holds/C3-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "D3": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/D3-profile.png",
+    "gripImg": "holds/D3-grip.png",
+    "desc": "Very slightly incut sloping pinch \nMacro foothold (flat)",
+	"notes": "Deeper near the centre. Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut (some have more than others) makes a surprisingly big difference."
+  },
+  "E3": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E3-profile.png",
+    "gripImg": "holds/E3-grip.png",
+    "desc": "Deeply incut jug with a left and right sidepull slot \nMacro foothold (incut)"
+  },
+  "F3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/F3-profile.png",
+    "gripImg": "holds/F3-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "G3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/G3-profile.png",
+    "gripImg": "holds/G3-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "H3": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/H3-profile.png",
+    "gripImg": "holds/H3-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "I3": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/I3-profile.png",
+    "gripImg": "holds/I3-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (sloping)"
+  },
+  "J3": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/J3-profile.png",
+    "gripImg": "holds/J3-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "K3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/K3-profile.png",
+    "gripImg": "holds/K3-grip.png",
+    "desc": "Incut sidepull with two slots (left is deeper) \nMacro foothold (incut)",
+    "notes": "The left side is on the verge of being a jug. Can be used as an undercling, but the bottom part of the hold is narrow has the shallowest edge (~10 mm)."
+  },
+  "L3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/L3-profile.png",
+    "gripImg": "holds/L3-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "M3": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M3-profile.png",
+    "gripImg": "holds/M3-grip.png",
+    "desc": "Deeply incut jug with a left and right sidepull slot \nMacro foothold (incut)"
+  },
+  "N3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N3-profile.png",
+    "gripImg": "holds/N3-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "O3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O3-profile.png",
+    "gripImg": "holds/O3-grip.png",
+    "desc": "Incut, slightly sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "P3": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/P3-profile.png",
+    "gripImg": "holds/P3-grip.png",
+    "desc": "Incut right sidepull crimp \nMacro foothold (incut)"
+  },
+  "Q3": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/Q3-profile.png",
+    "gripImg": "holds/Q3-grip.png",
+    "desc": "Slightly incut sloping crimp with a ~10mm nub to pinch on the left side \nMacro foothold (incut)"
+  },
+  "A4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/A4-profile.png",
+    "gripImg": "holds/A4-grip.png",
+    "desc": "Long, deeply incut jug, angled slightly right \nMacro foothold (incut)"
+  },
+  "B4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B4-profile.png",
+    "gripImg": "holds/B4-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "C4": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/C4-profile.png",
+    "gripImg": "holds/C4-grip.png",
+    "desc": "Deeply incut undercling jug, angled slightly right \nMacro foothold (sloping)",
+	"notes": "One of the mega jug underclings, along with H2 and I11. Mega jug set: these are ~50+ mm deeply incut holds that are easily matchable."
+  },
+  "D4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/D4-profile.png",
+    "gripImg": "holds/D4-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "E4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E4-profile.png",
+    "gripImg": "holds/E4-grip.png",
+    "desc": "Deeply incut long jug \nMacro foothold (incut)"
+  },
+  "F4": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/F4-profile.png",
+    "gripImg": "holds/F4-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Can be used as a right sidepull. Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "G4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/G4-profile.png",
+    "gripImg": "holds/G4-grip.png",
+    "desc": "Deeply incut left sidepull mini jug \nMacro foothold (incut)"
+  },
+  "H4": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/H4-profile.png",
+    "gripImg": "holds/H4-grip.png",
+    "desc": "Very slightly incut sloping pinch, vertical \nMacro foothold (flat)"
+  },
+  "I4": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/I4-profile.png",
+    "gripImg": "holds/I4-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (sloping)",
+    "notes": "On the verge of being a mega jug, it's just slopey enough that it doesn't quite feel like one—far less incut and juggy than I11 or H2."
+  },
+  "J4": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/J4-profile.png",
+    "gripImg": "holds/J4-grip.png",
+    "desc": "Slightly incut sloper \nMacro foothold (incut)"
+  },
+  "K4": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/K4-profile.png",
+    "gripImg": "holds/K4-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "L4": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/L4-profile.png",
+    "gripImg": "holds/L4-grip.png",
+    "desc": "Slightly incut sloper, angled left \nMacro foothold (incut)",
+    "notes": "It's a little more incut and lower profile than similar holds H9 and J9, easier to use."
+  },
+  "M4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M4-profile.png",
+    "gripImg": "holds/M4-grip.png",
+    "desc": "Deeply incut right sidepull mini jug \nMacro foothold (incut)",
+    "notes": "On the verge of not being a jug, but I like to crimp and I usually use this with an open hand grip which is a sign of jugginess."
+  },
+  "N4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/N4-profile.png",
+    "gripImg": "holds/N4-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "O4": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/O4-profile.png",
+    "gripImg": "holds/O4-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (sloping)",
+    "notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "P4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/P4-profile.png",
+    "gripImg": "holds/P4-grip.png",
+    "desc": "Long, deeply incut jug \nMacro foothold (incut)"
+  },
+  "Q4": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/Q4-profile.png",
+    "gripImg": "holds/Q4-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)"
+  },
+  "A5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/A5-profile.png",
+    "gripImg": "holds/A5-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "B5": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B5-profile.png",
+    "gripImg": "holds/B5-grip.png",
+    "desc": "Slightly incut sloper \nMacro foothold (incut)"
+  },
+  "C5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/C5-profile.png",
+    "gripImg": "holds/C5-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "D5": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/D5-profile.png",
+    "gripImg": "holds/D5-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)",
+    "notes": "One of the juggier, more incut slopers."
+  },
+  "E5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E5-profile.png",
+    "gripImg": "holds/E5-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "F5": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/F5-profile.png",
+    "gripImg": "holds/F5-grip.png",
+    "desc": "Deeply incut mini jug, angled right \nMacro foothold (incut)",
+    "notes": "One of the most common starting holds, and one of the most used holds on the Kilter Board in general."
+  },
+  "G5": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/G5-profile.png",
+    "gripImg": "holds/G5-grip.png",
+    "desc": "Deeply incut, sloping undercling mini jug \nMacro foothold (sloping)"
+  },
+  "H5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/H5-profile.png",
+    "gripImg": "holds/H5-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "I5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/I5-profile.png",
+    "gripImg": "holds/I5-grip.png",
+    "desc": "Long incut crimp with peak in centre \nMacro foothold (incut)"
+  },
+  "J5": {
+    "tier": 2,
+    "type": "Undercling",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/J5-profile.png",
+    "gripImg": "holds/J5-grip.png",
+    "desc": "Slightly incut sloping undercling \nMacro foothold (sloping)",
+    "notes": "On the verge of being a jug, it's just slopey and shallow enough that it doesn't quite feel like one. Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "K5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/K5-profile.png",
+    "gripImg": "holds/K5-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "L5": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/L5-profile.png",
+    "gripImg": "holds/L5-grip.png",
+    "desc": "Deeply incut mini jug, angled left \nMacro foothold (incut)"
+  },
+  "M5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/M5-profile.png",
+    "gripImg": "holds/M5-grip.png",
+    "desc": "Long, Slightly incut sloping crimp with peak in centre \nMacro foothold (incut)"
+  },
+  "N5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/N5-profile.png",
+    "gripImg": "holds/N5-grip.png",
+    "desc": "Slightly incut sloping crimp, angled slightly left \nMacro foothold (incut)"
+  },
+  "O5": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O5-profile.png",
+    "gripImg": "holds/O5-grip.png",
+    "desc": "Slightly incut, sloping vertical pinch \nMacro foothold (incut)",
+    "notes": "The right edge is more shallow and slopey."
+  },
+  "P5": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/P5-profile.png",
+    "gripImg": "holds/P5-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "Q5": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/Q5-profile.png",
+    "gripImg": "holds/Q5-grip.png",
+    "desc": "Deeply incut right sidepull mini jug \nMacro foothold (incut)"
+  },
+  "A6": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/A6-profile.png",
+    "gripImg": "holds/A6-grip.png",
+    "desc": "Deeply incut left sidepull mini jug \nMacro foothold (incut)"
+  },
+  "B6": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/B6-profile.png",
+    "gripImg": "holds/B6-grip.png",
+    "desc": "Slightly incut flat pinch with square edge, vertical \nMacro foothold (incut)",
+    "notes": "Left side slightly incut, right side is flat. Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut (some have more than others) makes a surprisingly big difference."
+  },
+  "C6": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/C6-profile.png",
+    "gripImg": "holds/C6-grip.png",
+    "desc": "Deeply incut sloping undercling mini jug \nMacro foothold (sloping)"
+  },
+  "D6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/D6-profile.png",
+    "gripImg": "holds/D6-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)",
+    "notes": "Usually set as a sidepull; the top is more shallow but makes a great foothold."
+  },
+  "E6": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E6-profile.png",
+    "gripImg": "holds/E6-grip.png",
+    "desc": "Long, deeply incut undercling jug \nMacro foothold (flat)",
+    "notes": "A versatile hold: you can have either hand on either of the two edges (the right is shallower); or you can hold it with one hand along the bottom point with two fingers on each edge (though it's a bit awkward). The sides of the hold, especially the left point, make decent footholds."
+  },
+  "F6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F6-profile.png",
+    "gripImg": "holds/F6-grip.png",
+    "desc": "Slightly incut left sidepull crimp \nMacro foothold (incut)"
+  },
+  "G6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/G6-profile.png",
+    "gripImg": "holds/G6-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "H6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/H6-profile.png",
+    "gripImg": "holds/H6-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "I6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/I6-profile.png",
+    "gripImg": "holds/I6-grip.png",
+    "desc": "Slightly incut, nearly flat crimp \nMacro foothold (incut)"
+  },
+  "J6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/J6-profile.png",
+    "gripImg": "holds/J6-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "K6": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~55 mm edge",
+    "profileImg": "holds/K6-profile.png",
+    "gripImg": "holds/K6-grip.png",
+    "desc": "Deeply incut sloping undercling mini jug \nMacro foothold (sloping)",
+    "notes": "Not as juggy or incut as some of the other undercling jugs."
+  },
+  "L6": {
+    "tier": 3,
+    "type": "Pinch",
+    "edgeSize": "~35 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/L6-profile.png",
+    "gripImg": "holds/L6-grip.png",
+    "desc": "Flat, sloping fat pinch \nMacro foothold (incut)",
+    "notes": "Sloping pinch set: these are the worst pinches on the Kilter Board. The large edge size means they feel decent at 40° or 45°, but being fat and slopey means they get pretty heinous at steeper angles or without good feet."
+  },
+  "M6": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/M6-profile.png",
+    "gripImg": "holds/M6-grip.png",
+    "desc": "Deeply incut undercling jug, angled right \nMacro foothold (incut)"
+  },
+  "N6": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N6-profile.png",
+    "gripImg": "holds/N6-grip.png",
+    "desc": "Slightly incut, nearly flat pinch or crimp \nMacro foothold (incut)"
+  },
+  "O6": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/O6-profile.png",
+    "gripImg": "holds/O6-grip.png",
+    "desc": "Deeply incut sloping undercling mini jug, angled right \nMacro foothold (sloping)",
+    "notes": "Not as juggy or incut as some of the other undercling jugs."
+  },
+  "P6": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/P6-profile.png",
+    "gripImg": "holds/P6-grip.png",
+    "desc": "Long incut crimp, angled right \nMacro foothold (incut)"
+  },
+  "Q6": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/Q6-profile.png",
+    "gripImg": "holds/Q6-grip.png",
+    "desc": "Flat pinch with square edge, angled right \nMacro foothold (flat)",
+    "notes": "Large edge and forgiving angle make this juggy."
+  },
+  "A7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~55 mm edge",
+    "profileImg": "holds/A7-profile.png",
+    "gripImg": "holds/A7-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)",
+    "notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "B7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B7-profile.png",
+    "gripImg": "holds/B7-grip.png",
+    "desc": "Incut sloping mini jug, angled left \nMacro foothold (incut)"
+  },
+  "C7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/C7-profile.png",
+    "gripImg": "holds/C7-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "D7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/D7-profile.png",
+    "gripImg": "holds/D7-grip.png",
+    "desc": "Deeply incut, sloping left sidepull mini jug \nMacro foothold (incut)"
+  },
+  "E7": {
+    "tier": 3,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "angleSensitive": true,
+    "profileImg": "holds/E7-profile.png",
+    "gripImg": "holds/E7-grip.png",
+    "desc": "Sloping pinch, vertical \nMacro foothold (sloping)",
+    "notes": "Sloping pinch set: these are the worst pinches on the Kilter Board. The large edge size means they feel decent at 40° or 45°, but being fat and slopey means they get pretty heinous at steeper angles or without good feet."
+  },
+  "F7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F7-profile.png",
+    "gripImg": "holds/F7-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "G7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/G7-profile.png",
+    "gripImg": "holds/G7-grip.png",
+    "desc": "Deeply incut sloping left sidepull jug \nMacro foothold (incut)",
+    "notes": "Just incut enough to feel like a jug."
+  },
+  "H7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/H7-profile.png",
+    "gripImg": "holds/H7-grip.png",
+    "desc": "Incut left sidepull crimp \nMacro foothold (incut)"
+  },
+  "I7": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/I7-profile.png",
+    "gripImg": "holds/I7-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)",
+    "notes": "On the verge of being a jug at 40°, this is more incut than many of the other Kilter Board slopers."
+  },
+  "J7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/J7-profile.png",
+    "gripImg": "holds/J7-grip.png",
+    "desc": "Slightly incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "K7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/K7-profile.png",
+    "gripImg": "holds/K7-grip.png",
+    "desc": "Deeply incut right sidepull mini jug \nMacro foothold (incut)"
+  },
+  "L7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/L7-profile.png",
+    "gripImg": "holds/L7-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges you find on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "M7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/M7-profile.png",
+    "gripImg": "holds/M7-grip.png",
+    "desc": "Deeply incut sloping jug, angled left \nMacro foothold (incut)",
+    "notes": "On the verge of not being a jug, it's just incut enough to feel like one."
+  },
+  "N7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N7-profile.png",
+    "gripImg": "holds/N7-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "O7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/O7-profile.png",
+    "gripImg": "holds/O7-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "P7": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/P7-profile.png",
+    "gripImg": "holds/P7-grip.png",
+    "desc": "Deeply incut right sidepull jug \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "Q7": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/Q7-profile.png",
+    "gripImg": "holds/Q7-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "A8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/A8-profile.png",
+    "gripImg": "holds/A8-grip.png",
+    "desc": "Slightly incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "B8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B8-profile.png",
+    "gripImg": "holds/B8-grip.png",
+    "desc": "Incut crimp, angled right \nMacro foothold (incut)"
+  },
+  "C8": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/C8-profile.png",
+    "gripImg": "holds/C8-grip.png",
+    "desc": "Deeply incut sloping undercling jug \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "D8": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/D8-profile.png",
+    "gripImg": "holds/D8-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)"
+  },
+  "E8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/E8-profile.png",
+    "gripImg": "holds/E8-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (sloping)"
+  },
+  "F8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F8-profile.png",
+    "gripImg": "holds/F8-grip.png",
+    "desc": "Incut crimp, angled right \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "G8": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/G8-profile.png",
+    "gripImg": "holds/G8-grip.png",
+    "desc": "Deeply incut mini jug, angled left \nMacro foothold (incut)"
+  },
+  "H8": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/H8-profile.png",
+    "gripImg": "holds/H8-grip.png",
+    "desc": "Slightly incut sloping pinch, vertical \nMacro foothold (incut)",
+	"notes": "Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut (some have more than others) (some have more than others) makes a surprisingly big difference."
+  },
+  "I8": {
+    "tier": 2,
+    "type": ["Undercling", "Sloper"],
+    "edgeSize": "~55 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/I8-profile.png",
+    "gripImg": "holds/I8-grip.png",
+    "desc": "Slightly incut undercling sloper \nMacro foothold (incut)",
+    "notes": "On the verge of being a jug due to its large edge size, it's just shallow and slopey enough that it doesn't quite feel like one. With bad feet or at steep angles, this becomes very poor and friction dependent."
+  },
+  "J8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/J8-profile.png",
+    "gripImg": "holds/J8-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "K8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/K8-profile.png",
+    "gripImg": "holds/K8-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "L8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/L8-profile.png",
+    "gripImg": "holds/L8-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "M8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M8-profile.png",
+    "gripImg": "holds/M8-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)"
+  },
+  "N8": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/N8-profile.png",
+    "gripImg": "holds/N8-grip.png",
+    "desc": "Flat crimp, angled right \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "O8": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/O8-profile.png",
+    "gripImg": "holds/O8-grip.png",
+    "desc": "Deeply incut sloping jug, angled right \nMacro foothold (incut)"
+  },
+  "P8": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/P8-profile.png",
+    "gripImg": "holds/P8-grip.png",
+    "desc": "Deeply incut sloping undercling mini jug, angled slightly right \nMacro foothold (sloping)"
+  },
+  "Q8": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q8-profile.png",
+    "gripImg": "holds/Q8-grip.png",
+    "desc": "Incut right sidepull crimp \nMacro foothold (incut)"
+  },
+  "A9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/A9-profile.png",
+    "gripImg": "holds/A9-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "B9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B9-profile.png",
+    "gripImg": "holds/B9-grip.png",
+    "desc": "Deeply incut left sidepull mini jug \nMacro foothold (incut)"
+  },
+  "C9": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/C9-profile.png",
+    "gripImg": "holds/C9-grip.png",
+    "desc": "Flat pinch with square edge, angled right \nMacro foothold (incut)",
+	"notes": "Large edge and forgiving angle make this juggy. Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "D9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/D9-profile.png",
+    "gripImg": "holds/D9-grip.png",
+    "desc": "Deeply incut sloping mini jug, angled left \nMacro foothold (incut)"
+  },
+  "E9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/E9-profile.png",
+    "gripImg": "holds/E9-grip.png",
+    "desc": "Incut crimp, angled left \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges you find on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "F9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F9-profile.png",
+    "gripImg": "holds/F9-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "G9": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~25 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/G9-profile.png",
+    "gripImg": "holds/G9-grip.png",
+    "desc": "Flat diamond-shaped pinch \nMacro foothold (incut)",
+	"notes": "Right edge is shallower, maybe 20 mm."
+  },
+  "H9": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/H9-profile.png",
+    "gripImg": "holds/H9-grip.png",
+    "desc": "Incut sloper, angled right \nMacro foothold (incut)"
+  },
+  "I9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/I9-profile.png",
+    "gripImg": "holds/I9-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)"
+  },
+  "J9": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/J9-profile.png",
+    "gripImg": "holds/J9-grip.png",
+    "desc": "Incut sloper, angled left \nMacro foothold (incut)"
+  },
+  "K9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/K9-profile.png",
+    "gripImg": "holds/K9-grip.png",
+    "desc": "Deeply incut sloping jug, angled right \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "L9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/L9-profile.png",
+    "gripImg": "holds/L9-grip.png",
+    "desc": "Long incut crimp \nMacro foothold (incut)"
+  },
+  "M9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M9-profile.png",
+    "gripImg": "holds/M9-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "N9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/N9-profile.png",
+    "gripImg": "holds/N9-grip.png",
+    "desc": "Deeply incut mini jug, angled left \nMacro foothold (flat)"
+  },
+  "O9": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O9-profile.png",
+    "gripImg": "holds/O9-grip.png",
+    "desc": "Deeply incut mini jug, angled right \nMacro foothold (incut)"
+  },
+  "P9": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/P9-profile.png",
+    "gripImg": "holds/P9-grip.png",
+    "desc": "Slightly incut flat pinch with square edge, angled left \nMacro foothold (flat)",
+	"notes": "Top slightly incut, bottom is flat. Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut (some have more than others) makes a surprisingly big difference."
+  },
+  "Q9": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q9-profile.png",
+    "gripImg": "holds/Q9-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "A10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/A10-profile.png",
+    "gripImg": "holds/A10-grip.png",
+    "desc": "Deeply incut sloping jug \nMacro foothold (incut)"
+  },
+  "B10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/B10-profile.png",
+    "gripImg": "holds/B10-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "C10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~65 mm edge",
+    "profileImg": "holds/C10-profile.png",
+    "gripImg": "holds/C10-grip.png",
+    "desc": "Deeply incut sloping undercling jug \nMacro foothold (sloping)",
+	"notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "D10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/D10-profile.png",
+    "gripImg": "holds/D10-grip.png",
+    "desc": "Deeply incut sloping mini jug, angled right \nMacro foothold (incut)"
+  },
+  "E10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/E10-profile.png",
+    "gripImg": "holds/E10-grip.png",
+    "desc": "Deeply incut sloping jug, angled left \nMacro foothold (incut)"
+  },
+  "F10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/F10-profile.png",
+    "gripImg": "holds/F10-grip.png",
+    "desc": "Slightly incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "G10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/G10-profile.png",
+    "gripImg": "holds/G10-grip.png",
+    "desc": "Slightly incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "H10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/H10-profile.png",
+    "gripImg": "holds/H10-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges found on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "I10": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/I10-profile.png",
+    "gripImg": "holds/I10-grip.png",
+    "desc": "Incut mini sloper \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°. Very good at less steep angles."
+  },
+  "J10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/J10-profile.png",
+    "gripImg": "holds/J10-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "K10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/K10-profile.png",
+    "gripImg": "holds/K10-grip.png",
+    "desc": "Slightly incut nearly flat crimp, angled right \nMacro foothold (incut)"
+  },
+  "L10": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~45 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/L10-profile.png",
+    "gripImg": "holds/L10-grip.png",
+    "desc": "Fat flat pinch with rounded edge, angled left \nMacro foothold (flat)",
+	"notes": "The large edge size and more forgiving angle make up for it being fat and slopey. It's also less slopey and has a more square edge than the worst Kilter Board pinches."
+  },
+  "M10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/M10-profile.png",
+    "gripImg": "holds/M10-grip.png",
+    "desc": "Incut crimp, angled left \nMacro foothold (incut)"
+  },
+  "N10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/N10-profile.png",
+    "gripImg": "holds/N10-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (flat)"
+  },
+  "O10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~65 mm edge",
+    "profileImg": "holds/O10-profile.png",
+    "gripImg": "holds/O10-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)",
+	"notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "P10": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/P10-profile.png",
+    "gripImg": "holds/P10-grip.png",
+    "desc": "Incut crimp, angled right \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges found on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "Q10": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q10-profile.png",
+    "gripImg": "holds/Q10-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "A11": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/A11-profile.png",
+    "gripImg": "holds/A11-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)"
+  },
+  "B11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/B11-profile.png",
+    "gripImg": "holds/B11-grip.png",
+    "desc": "Incut crimp, angled left \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges found on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "C11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/C11-profile.png",
+    "gripImg": "holds/C11-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (sloping)"
+  },
+  "D11": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/D11-profile.png",
+    "gripImg": "holds/D11-grip.png",
+    "desc": "Incut sloping pinch \nMacro foothold (incut)",
+	"notes": "Right side is more shallow."
+  },
+  "E11": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E11-profile.png",
+    "gripImg": "holds/E11-grip.png",
+    "desc": "Deeply incut undercling mini jug, angled left \nMacro foothold (sloping)"
+  },
+  "F11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F11-profile.png",
+    "gripImg": "holds/F11-grip.png",
+    "desc": "Slightly incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "G11": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/G11-profile.png",
+    "gripImg": "holds/G11-grip.png",
+    "desc": "Incut sloping left sidepull jug with square edge \nMacro foothold (incut)"
+  },
+  "H11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/H11-profile.png",
+    "gripImg": "holds/H11-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "I11": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~55 mm edge",
+    "profileImg": "holds/I11-profile.png",
+    "gripImg": "holds/I11-grip.png",
+    "desc": "Deeply incut undercling jug or sidepull (either side) \nMacro foothold (incut)",
+	"notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "J11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/J11-profile.png",
+    "gripImg": "holds/J11-grip.png",
+    "desc": "Incut sloping crimp, angled right \nMacro foothold (incut)",
+	"notes": "There is a slightly deeper, more incut part on the left. Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "K11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/K11-profile.png",
+    "gripImg": "holds/K11-grip.png",
+    "desc": "Incut sloping left sidepull crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "L11": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~45 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/L11-profile.png",
+    "gripImg": "holds/L11-grip.png",
+    "desc": "Slightly incut sloper \nMacro foothold (flat)",
+	"notes": "This is juggy at less steep angles due to its large and relatively flat edge. Becomes more dependent on friction and body position at steeper angles."
+  },
+  "M11": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M11-profile.png",
+    "gripImg": "holds/M11-grip.png",
+    "desc": "Deeply incut mini jug, angled right \nMacro foothold (incut)"
+  },
+  "N11": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N11-profile.png",
+    "gripImg": "holds/N11-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges found on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "O11": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/O11-profile.png",
+    "gripImg": "holds/O11-grip.png",
+    "desc": "Deeply incut left sidepull mini jug \nMacro foothold (incut)"
+	},
+  "P11": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/P11-profile.png",
+    "gripImg": "holds/P11-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)"
+  },
+  "Q11": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/Q11-profile.png",
+    "gripImg": "holds/Q11-grip.png",
+    "desc": "Deeply incut right sidepull mini jug \nMacro foothold (sloping)"
+  },
+  "A12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/A12-profile.png",
+    "gripImg": "holds/A12-grip.png",
+    "desc": "Incut sloping crimp with square edge, angled left \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "B12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/B12-profile.png",
+    "gripImg": "holds/B12-grip.png",
+    "desc": "Incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "C12": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/C12-profile.png",
+    "gripImg": "holds/C12-grip.png",
+    "desc": "Deeply incut undercling mini jug, angled left \nMacro foothold (sloping)"
+  },
+  "D12": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/D12-profile.png",
+    "gripImg": "holds/D12-grip.png",
+    "desc": "Slightly incut sloping jug with large edge \nMacro foothold (incut)",
+	"notes": "Edge is large enough to make it a jug even though it's only slightly incut."
+  },
+  "E12": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/E12-profile.png",
+    "gripImg": "holds/E12-grip.png",
+    "desc": "Incut sloping mini jug with square edge, angled right \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "F12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F12-profile.png",
+    "gripImg": "holds/F12-grip.png",
+    "desc": "Slightly incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "G12": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/G12-profile.png",
+    "gripImg": "holds/G12-grip.png",
+    "desc": "Slightly incut pinch with square edge, angled right \nMacro foothold (flat)",
+	"notes": "Longer and larger edge on the left (right edge ~20 mm). Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut makes a surprisingly big difference."
+  },
+  "H12": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/H12-profile.png",
+    "gripImg": "holds/H12-grip.png",
+    "desc": "Deeply incut sloping jug, angled left \nMacro foothold (incut)"
+  },
+  "I12": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/I12-profile.png",
+    "gripImg": "holds/I12-grip.png",
+    "desc": "Very slightly incut sloping pinch, vertical \nMacro foothold (flat)"
+  },
+  "J12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/J12-profile.png",
+    "gripImg": "holds/J12-grip.png",
+    "desc": "Slightly incut nearly flat crimp, angled left \nMacro foothold (incut)"
+  },
+  "K12": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/K12-profile.png",
+    "gripImg": "holds/K12-grip.png",
+    "desc": "Slightly incut flat pinch, vertical \nMacro foothold (incut)",
+	"notes": "The iconic wave pinch can be used in many different ways: a pinch, a crimp, a gaston, and it can even be matched with one hand pinching and the other hand on the top tip."
+  },
+  "L12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/L12-profile.png",
+    "gripImg": "holds/L12-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (flat)"
+  },
+  "M12": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/M12-profile.png",
+    "gripImg": "holds/M12-grip.png",
+    "desc": "Deeply incut mini jug, angled left \nMacro foothold (incut)"
+  },
+  "N12": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/N12-profile.png",
+    "gripImg": "holds/N12-grip.png",
+    "desc": "Flat right sidepull crimp \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "O12": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~35 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/O12-profile.png",
+    "gripImg": "holds/O12-grip.png",
+    "desc": "Flat pinch with square edge, angled left \nMacro foothold (flat)"
+	},
+  "P12": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~65 mm edge",
+    "profileImg": "holds/P12-profile.png",
+    "gripImg": "holds/P12-grip.png",
+    "desc": "Deeply incut undercling jug \nMacro foothold (incut)"
+  },
+  "Q12": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/Q12-profile.png",
+    "gripImg": "holds/Q12-grip.png",
+    "desc": "Incut crimp with square edge, angled right \nMacro foothold (incut)",
+	"notes": "Square edge set: These have an incut section followed by a thick, square edge that acts as a sloper, making the part you grip thicker and forcing a more open-hand grip."
+  },
+  "A13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~60 mm edge",
+    "profileImg": "holds/A13-profile.png",
+    "gripImg": "holds/A13-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)",
+	"notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "B13": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B13-profile.png",
+    "gripImg": "holds/B13-grip.png",
+    "desc": "Flat vertical pinch with square edge \nMacro foothold (flat)"
+  },
+  "C13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/C13-profile.png",
+    "gripImg": "holds/C13-grip.png",
+    "desc": "Deeply incut sloping left sidepull mini jug \nMacro foothold (incut)"
+  },
+  "D13": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/D13-profile.png",
+    "gripImg": "holds/D13-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "E13": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/E13-profile.png",
+    "gripImg": "holds/E13-grip.png",
+    "desc": "Slightly incut sloping pinch \nMacro foothold (flat)",
+	"notes": "Left edge is longer, larger, and more incut. Right edge is around 15 mm and flat."
+  },
+  "F13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/F13-profile.png",
+    "gripImg": "holds/F13-grip.png",
+    "desc": "Slightly incut sloping left sidepull crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "G13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/G13-profile.png",
+    "gripImg": "holds/G13-grip.png",
+    "desc": "Deeply incut sloping mini jug \nMacro foothold (incut)"
+  },
+  "H13": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/H13-profile.png",
+    "gripImg": "holds/H13-grip.png",
+    "desc": "Incut sloping pinch \nMacro foothold (incut)",
+	"notes": "Longer, deeper edge on left. Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "I13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/I13-profile.png",
+    "gripImg": "holds/I13-grip.png",
+    "desc": "Deeply incut mini jug \nMacro foothold (incut)",
+	"notes": "The best mini jug on the Kilter Board."
+  },
+  "J13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/J13-profile.png",
+    "gripImg": "holds/J13-grip.png",
+    "desc": "Slightly incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "K13": {
+    "tier": 1,
+    "type": ["Undercling", "Jug"],
+    "edgeSize": "~55 mm edge",
+    "profileImg": "holds/K13-profile.png",
+    "gripImg": "holds/K13-grip.png",
+    "desc": "Deeply incut undercling mini jug, angled right \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "L13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/L13-profile.png",
+    "gripImg": "holds/L13-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "M13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/M13-profile.png",
+    "gripImg": "holds/M13-grip.png",
+    "desc": "Deeply incut sloping jug \nMacro foothold (incut)",
+	"notes": "Less juggy and more slopey than most Kilter Board jugs."
+  },
+  "N13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N13-profile.png",
+    "gripImg": "holds/N13-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "O13": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/O13-profile.png",
+    "gripImg": "holds/O13-grip.png",
+    "desc": "Deeply incut jug \nMacro foothold (incut)",
+	"notes": "Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+	},
+  "P13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/P13-profile.png",
+    "gripImg": "holds/P13-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Properly incut, has a bite to it."
+  },
+  "Q13": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q13-profile.png",
+    "gripImg": "holds/Q13-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "A14": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/A14-profile.png",
+    "gripImg": "holds/A14-grip.png",
+    "desc": "Deeply incut sloping mini jug, angled left \nMacro foothold (incut)"
+  },
+  "B14": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/B14-profile.png",
+    "gripImg": "holds/B14-grip.png",
+    "desc": "Incut sloping jug, angled right \nMacro foothold (incut)",
+	"notes": "Edge is large enough to make it a jug even though it's only slightly incut."
+  },
+  "C14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/C14-profile.png",
+    "gripImg": "holds/C14-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)"
+  },
+  "D14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/D14-profile.png",
+    "gripImg": "holds/D14-grip.png",
+    "desc": "Incut left sidepull crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges found on many Kilter Board crimps. These are sharper and have a bite to them."
+  },
+  "E14": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/E14-profile.png",
+    "gripImg": "holds/E14-grip.png",
+    "desc": "Deeply incut left sidepull jug \nMacro foothold (incut)"
+  },
+  "F14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/F14-profile.png",
+    "gripImg": "holds/F14-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+	},
+  "G14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/G14-profile.png",
+    "gripImg": "holds/G14-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "H14": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/H14-profile.png",
+    "gripImg": "holds/H14-grip.png",
+    "desc": "Flat crimp, angled right \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "I14": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/I14-profile.png",
+    "gripImg": "holds/I14-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)"
+  },
+  "J14": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/J14-profile.png",
+    "gripImg": "holds/J14-grip.png",
+    "desc": "Flat crimp, angled left \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat-edge or slightly incut holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "K14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/K14-profile.png",
+    "gripImg": "holds/K14-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "L14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/L14-profile.png",
+    "gripImg": "holds/L14-grip.png",
+    "desc": "Slightly incut nearly flat crimp, angled right \nMacro foothold (incut)"
+  },
+  "M14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/M14-profile.png",
+    "gripImg": "holds/M14-grip.png",
+    "desc": "Slightly incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "N14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/N14-profile.png",
+    "gripImg": "holds/N14-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "O14": {
+    "tier": 2,
+    "type": "Undercling",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/O14-profile.png",
+    "gripImg": "holds/O14-grip.png",
+    "desc": "Incut undercling, angled right \nMacro foothold (sloping)",
+	"notes": "Nearly a jug, but slightly shallower than some of the other similar holds."
+	},
+  "P14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/P14-profile.png",
+    "gripImg": "holds/P14-grip.png",
+    "desc": "Slightly incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "Q14": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q14-profile.png",
+    "gripImg": "holds/Q14-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "A15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/A15-profile.png",
+    "gripImg": "holds/A15-grip.png",
+    "desc": "Incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "B15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B15-profile.png",
+    "gripImg": "holds/B15-grip.png",
+    "desc": "Incut sloping left sidepull crimp \nMacro foothold (incut)"
+  },
+  "C15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/C15-profile.png",
+    "gripImg": "holds/C15-grip.png",
+    "desc": "Incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "D15": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/D15-profile.png",
+    "gripImg": "holds/D15-grip.png",
+    "desc": "Incut sloping mini jug, angled left \nMacro foothold (incut)"
+  },
+  "E15": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/E15-profile.png",
+    "gripImg": "holds/E15-grip.png",
+    "desc": "Very slightly incut sloping pinch, vertical \nMacro foothold (sloping)"
+  },
+  "F15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/F15-profile.png",
+    "gripImg": "holds/F15-grip.png",
+    "desc": "Slightly incut sloping crimp with square edge \nMacro foothold (incut)",
+	"notes": "One of the worse variations of this hold type, this has a shallow, narrow, and slopey incut section behind the fat square edge. This does not have a bite to it and is awkward to full crimp."
+	},
+  "G15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/G15-profile.png",
+    "gripImg": "holds/G15-grip.png",
+    "desc": "Incut sloping crimp, angled left \nMacro foothold (incut)"
+  },
+  "H15": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/H15-profile.png",
+    "gripImg": "holds/H15-grip.png",
+    "desc": "Incut sloper, angled right \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "I15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/I15-profile.png",
+    "gripImg": "holds/I15-grip.png",
+    "desc": "Slightly incut sloping crimp \nMacro foothold (incut)"
+  },
+  "J15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/J15-profile.png",
+    "gripImg": "holds/J15-grip.png",
+    "desc": "Incut sloping crimp with square edge \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "K15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/K15-profile.png",
+    "gripImg": "holds/K15-grip.png",
+    "desc": "Incut sloping right sidepull crimp \nMacro foothold (incut)"
+  },
+  "L15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+    "profileImg": "holds/L15-profile.png",
+    "gripImg": "holds/L15-grip.png",
+    "desc": "Incut crimp \nMacro foothold (incut)",
+	"notes": "Heart-shaped crimp set: these are the most classic and truly incut crimps compared with the more slopey rounded edges many Kilter Board crimps have. These are sharper and have a bite to them."
+  },
+  "M15": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~45 mm edge",
+    "profileImg": "holds/M15-profile.png",
+    "gripImg": "holds/M15-grip.png",
+    "desc": "Deeply incut sloping left sidepull jug \nMacro foothold (incut)"
+  },
+  "N15": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~35 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/N15-profile.png",
+    "gripImg": "holds/N15-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)"
+  },
+  "O15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/O15-profile.png",
+    "gripImg": "holds/O15-grip.png",
+    "desc": "Incut sloping crimp with square edge \nMacro foothold (incut)"
+	},
+  "P15": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/P15-profile.png",
+    "gripImg": "holds/P15-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "Q15": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~30 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/Q15-profile.png",
+    "gripImg": "holds/Q15-grip.png",
+    "desc": "Flat vertical pinch with square edge \nMacro foothold (flat)"
+  },
+  "A16": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/A16-profile.png",
+    "gripImg": "holds/A16-grip.png",
+    "desc": "Flat pinch with square edge, angled right \nMacro foothold (incut)",
+	"notes": "Large edge and forgiving angle make this juggy. Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "B16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/B16-profile.png",
+    "gripImg": "holds/B16-grip.png",
+    "desc": "Incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "C16": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/C16-profile.png",
+    "gripImg": "holds/C16-grip.png",
+    "desc": "Deeply incut sloping jug, angled right \nMacro foothold (incut)",
+	"notes": "One of the juggiest holds on the board. Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "D16": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/D16-profile.png",
+    "gripImg": "holds/D16-grip.png",
+    "desc": "Incut sloping mini jug, angled right \nMacro foothold (incut)"
+  },
+  "E16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/E16-profile.png",
+    "gripImg": "holds/E16-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (sloping)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "F16": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/F16-profile.png",
+    "gripImg": "holds/F16-grip.png",
+    "desc": "Incut sloper, angled left \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+	},
+  "G16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/G16-profile.png",
+    "gripImg": "holds/G16-grip.png",
+    "desc": "Incut sloping crimp, angled right \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "H16": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~20 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/H16-profile.png",
+    "gripImg": "holds/H16-grip.png",
+    "desc": "Flat sloping crimp \nMacro foothold (flat)",
+	"notes": "The worst crimp on the Kilter Board other than foot chips. This feels significantly worse than a perfectly flat 20 mm edge."
+  },
+  "I16": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~50 mm edge",
+    "profileImg": "holds/I16-profile.png",
+    "gripImg": "holds/I16-grip.png",
+    "desc": "Deeply incut sloping jug \nMacro foothold (incut)",
+	"notes": "Due to its position in the middle of the board, this is one of the most versatile mega jugs. Mega jug set: these are ~50+ mm incut holds that are easily matchable."
+  },
+  "J16": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~35 mm edge",
+    "profileImg": "holds/J16-profile.png",
+    "gripImg": "holds/J16-grip.png",
+    "desc": "Incut sloping jug, angled right \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "K16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/K16-profile.png",
+    "gripImg": "holds/K16-grip.png",
+    "desc": "Incut sloping crimp \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "L16": {
+    "tier": 2,
+    "type": "Sloper",
+    "edgeSize": "~30 mm edge",
+    "profileImg": "holds/L16-profile.png",
+    "gripImg": "holds/L16-grip.png",
+    "desc": "Incut sloper \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  },
+  "M16": {
+    "tier": 2,
+    "type": "Pinch",
+    "edgeSize": "~35 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/M16-profile.png",
+    "gripImg": "holds/M16-grip.png",
+    "desc": "Slightly incut sloping pinch, angled left \nMacro foothold (incut)",
+	"notes": "Slightly incut pinch set: some of the better intermediate pinches on the Kilter Board, that slight incut (some have more than others) makes a surprisingly big difference."
+  },
+  "N16": {
+    "tier": 3,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+	"angleSensitive": true,
+    "profileImg": "holds/N16-profile.png",
+    "gripImg": "holds/N16-grip.png",
+    "desc": "Flat crimp, angled right \nMacro foothold (flat)",
+	"notes": "Half-moon set: these are angled, flat holds that tend to be quite bad and friction-dependent unless good opposing feet or hands are provided."
+  },
+  "O16": {
+    "tier": 1,
+    "type": "Jug",
+    "edgeSize": "~40 mm edge",
+    "profileImg": "holds/O16-profile.png",
+    "gripImg": "holds/O16-grip.png",
+    "desc": "Deeply incut sloping mini jug \nMacro foothold (incut)"
+	},
+  "P16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/P16-profile.png",
+    "gripImg": "holds/P16-grip.png",
+    "desc": "Slightly incut sloping crimp, angled right \nMacro foothold (incut)"
+  },
+  "Q16": {
+    "tier": 2,
+    "type": "Crimp",
+    "edgeSize": "~25 mm edge",
+    "profileImg": "holds/Q16-profile.png",
+    "gripImg": "holds/Q16-grip.png",
+    "desc": "Incut crimp, angled left \nMacro foothold (incut)",
+	"notes": "Nearly-a-jug set: Very good holds that are just shallow or slopey enough that they're not quite a jug. Big deadpoints to these are commonly set, especially at 40°-50°."
+  }
+}
